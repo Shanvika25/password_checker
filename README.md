@@ -1,5 +1,7 @@
 ## Password Strength Checker
 
+Live URL: https://shanvika-password-checker.vercel.app/
+
 A modern, educational password strength checker built with **vanilla HTML, CSS, and JavaScript**.  
 It analyzes password strength in real time, highlights weaknesses, and helps generate strong, memorable passwords.
 
