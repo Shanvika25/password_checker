@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="app-header">
+        <div class="header-top-row">
+          <h1>Password Strength Checker</h1>
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="theme-toggle-btn"
+            aria-label="Toggle dark or light mode"
+          >
+            Light mode
+          </button>
+        </div>
+        <p>Type a password below to see its strength and get instant feedback.</p>
+      </header>
+
+      <main class="app-main">
+        <section class="password-section">
+          <label for="password-input" class="field-label">Enter Password</label>
+          <div class="password-input-wrapper">
+            <input
+              type="password"
+              id="password-input"
+              class="password-input"
+              placeholder="Enter a strong password"
+              autocomplete="new-password"
+            />
+            <button
+              type="button"
+              id="toggle-visibility"
+              class="toggle-visibility-btn"
+              aria-label="Show or hide password"
+            >
+              Show
+            </button>
+          </div>
+          <div class="password-actions">
+            <button
+              type="button"
+              id="generate-password-btn"
+              class="generate-password-btn"
+            >
+              Generate Strong Password
+            </button>
+          </div>
+        </section>
+
+        <section class="strength-section">
+          <div class="strength-label-row">
+            <span class="field-label">Strength</span>
+            <span id="strength-text" class="strength-text">Start typing...</span>
+          </div>
+          <div class="strength-meter" aria-hidden="true">
+            <div id="strength-bar" class="strength-bar"></div>
+          </div>
+          <div class="crack-time-row">
+            <span class="crack-time-label">Estimated time to crack:</span>
+            <span id="crack-time-text" class="crack-time-text">N/A</span>
+          </div>
+        </section>
+
+        <section class="feedback-section">
+          <h2 class="feedback-title">Feedback</h2>
+          <ul id="feedback-list" class="feedback-list">
+            <li class="feedback-placeholder">
+              Start typing a password to see detailed feedback here.
+            </li>
+          </ul>
+        </section>
+
+        <section class="suggestions-section">
+          <h2 class="feedback-title">Suggestions</h2>
+          <div class="suggestions-content">
+            <div class="requirements-block">
+              <h3 class="suggestions-subtitle">Requirements checklist</h3>
+              <div class="requirements-progress-row">
+                <span
+                  id="requirements-progress-text"
+                  class="requirements-progress-text"
+                >
+                  0 / 7 requirements met (0%)
+                </span>
+              </div>
+              <ul id="requirements-list" class="requirements-list"></ul>
+            </div>
+            <div class="generated-block">
+              <h3 class="suggestions-subtitle">Strong password helper</h3>
+              <div class="generated-password-row">
+                <span
+                  id="generated-password-text"
+                  class="generated-password-text"
+                  >Click "Generate Strong Password"</span
+                >
+                <button
+                  type="button"
+                  id="copy-password-btn"
+                  class="copy-password-btn"
+                >
+                  Copy
+                </button>
+              </div>
+              <p id="example-transform-text" class="suggestions-example">
+                Example: "password123" → "P@ssw0rd!2026"
+              </p>
+              <p id="suggestions-tip-text" class="suggestions-tip">
+                Tip: Turn a sentence into a password by using initials,
+                numbers, and symbols (e.g. "I got my job in 2026!" →
+                "Igmi2026!").
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <small>Built with vanilla JavaScript • No data is stored.</small>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
